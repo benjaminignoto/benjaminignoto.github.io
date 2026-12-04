@@ -7,7 +7,7 @@ author_profile: true
 
 ## Working Papers
 
-**Landscape diversity, agricultural yields, andresilience to weather shocks: Evidence from U.S. counties**  
+**Landscape diversity, agricultural yields, and resilience to weather shocks: Evidence from U.S. counties**  
 with Shuaiqi Wu, Bruno Lanz and Erwan Monier  
 *IRENE Working Paper 25-07*, 2025 · [PDF](https://www5.unine.ch/RePEc/ftp/irn/pdfs/WP25-07.pdf)
 
