@@ -8,9 +8,9 @@ author_profile: true
 ## Teaching Assistant, University of Neuchâtel (2022 – present)
 
 **Bachelor**
-* Introduction à l'économie 1
-* Introduction à l'économie 2
-* Changements Climatiques et Sociétés 
+* Introduction to Economics 1
+* Introduction to Economics 2
+* Climate Change and Society 
 * Economic Growth
 * Sustainable Development Economics
 
